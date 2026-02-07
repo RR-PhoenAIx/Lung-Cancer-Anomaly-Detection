@@ -1,0 +1,19 @@
+# Lung Cancer Anomaly Detection System - Production Requirements
+
+# Core ML
+torch>=2.0.0
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+
+# GUI
+gradio>=4.0.0
+
+# Visualization
+matplotlib>=3.7.0
+
+# Data source
+kagglehub
+
+# Optional: for GPU support
+# torch-cuda (install separately based on CUDA version)
